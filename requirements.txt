@@ -1,0 +1,9 @@
+# Tested combination (Python 3.10 - 3.12, Windows 11 x64).
+# mediapipe 0.10.14 is pinned ON PURPOSE: it ships the hand model inside the wheel
+# (no download at first run -> works fully offline) and still has the stable
+# `mediapipe.solutions.hands` API.  It requires numpy < 2.
+numpy==1.26.4
+opencv-contrib-python==4.10.0.84
+mediapipe==0.10.14
+moderngl==5.13.0
+glfw==2.11.0
